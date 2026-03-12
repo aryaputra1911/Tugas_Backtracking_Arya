@@ -11,7 +11,7 @@ Graph Coloring adalah masalah dalam teori graf di mana kita harus memberikan war
 * **Eliminasi**: Jika sebuah cabang tidak menghasilkan solusi, algoritma akan kembali (backtrack) ke langkah sebelumnya.
 
 ## Flowchart
-Berikut adalah alur logika program dalam bentuk flowchart (Rendered via Mermaid):
+Berikut adalah alur logika program dalam bentuk flowchart :
 
 ```mermaid
 graph TD
