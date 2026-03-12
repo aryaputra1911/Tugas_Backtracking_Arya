@@ -2,7 +2,7 @@
 
 ini adalah implementasi algoritma **Graph Coloring** (Pewarnaan Graf) menggunakan teknik **Backtracking** dalam bahasa pemrograman Python. Proyek ini dibuat untuk memenuhi tugas individu mata kuliah Algoritma.
 
-## 📌 Deskripsi Masalah
+##  Deskripsi Masalah
 Graph Coloring adalah masalah dalam teori graf di mana kita harus memberikan warna pada setiap simpul (node) sedemikian rupa sehingga tidak ada dua simpul yang bertetangga memiliki warna yang sama.
 
 **Prinsip Backtracking yang digunakan:**
@@ -10,7 +10,7 @@ Graph Coloring adalah masalah dalam teori graf di mana kita harus memberikan war
 * **Constraint**: Mengecek apakah warna simpul saat ini konflik dengan warna tetangganya.
 * **Eliminasi**: Jika sebuah cabang tidak menghasilkan solusi, algoritma akan kembali (backtrack) ke langkah sebelumnya.
 
-## 🧩 Flowchart
+## Flowchart
 Berikut adalah alur logika program dalam bentuk flowchart (Rendered via Mermaid):
 
 ```mermaid
