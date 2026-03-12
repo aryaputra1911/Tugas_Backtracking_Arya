@@ -1,6 +1,6 @@
 # Graph Coloring - Algoritma Backtracking
 
-ini adalah implementasi algoritma **Graph Coloring** (Pewarnaan Graf) menggunakan teknik **Backtracking** dalam bahasa pemrograman Python. Proyek ini dibuat untuk memenuhi tugas individu mata kuliah Algoritma.
+ini merupakan implementasi algoritma **Graph Coloring** (Pewarnaan Graf) menggunakan teknik **Backtracking** dalam bahasa pemrograman Python. 
 
 ##  Deskripsi Masalah
 Graph Coloring adalah masalah dalam teori graf di mana kita harus memberikan warna pada setiap simpul (node) sedemikian rupa sehingga tidak ada dua simpul yang bertetangga memiliki warna yang sama.
